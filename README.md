@@ -4,6 +4,8 @@
 
 I'm based in Poznań, Poland, and open to local frontend roles or remote opportunities with teams worldwide. Since moving to Poland in 2021, I've been studying frontend development and building personal projects. Before that, I ran and maintained online stores in Belarus, from 2015 to 2020, including Oktan.
 
+**AI workflow:** AI-assisted development (OpenAI Codex), familiarity with Spec-Driven Development (SDD).
+
 ## Featured projects
 
 - **[Angular Cinema](https://github.com/aoneban/imdbmovie)** — personal Angular app for browsing films, TV series, and people with the TMDB API. [Live demo](https://allscreen.netlify.app/main)
