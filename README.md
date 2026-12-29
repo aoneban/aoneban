@@ -6,11 +6,11 @@ I'm based in Poznań, Poland, and open to local frontend roles or remote opportu
 
 **Additional skills (personal project):** REST APIs, Cloudflare Workers, D1 (SQL).
 
-**AI workflow:** AI-assisted development (OpenAI Codex), familiarity with Spec-Driven Development (SDD).
+**AI workflow:** AI-assisted development (OpenAI Codex, Claude Code), practical application of Spec-Driven Development (SDD).
 
 ## Featured projects
 
-- **[Angular Cinema](https://github.com/aoneban/imdbmovie)** — personal Angular app for browsing films, TV series, and people, with a server-side TMDB proxy, authentication, and persistent user reviews and ratings. The public repository contains the frontend only. [Live demo](https://allscreen.netlify.app/main)
+- **[Angular Cinema](https://github.com/aoneban/imdbmovie)** — personal Angular app for browsing films, TV series, and people, with a server-side TMDB proxy, authentication, and persistent user reviews and ratings. The movie and TV trailer feature was developed following SDD, from specification and acceptance criteria to automated tests and browser acceptance checks. The public repository contains the frontend only. [Live demo](https://allscreen.netlify.app/main)
 - **[Async Race](https://github.com/aoneban/async-race)** — Angular and TypeScript learning project focused on CRUD operations, state, and UI controls.
 - **[Nonograms](https://github.com/aoneban/nonograms)** — vanilla JavaScript puzzle game with a timer and saved progress. [Live demo](https://aoneban.github.io/nonograms/)
 
